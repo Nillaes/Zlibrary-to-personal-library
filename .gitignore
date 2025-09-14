@@ -1,0 +1,5 @@
+Books/
+data/
+test/
+.mypy_cache/
+conn.py
